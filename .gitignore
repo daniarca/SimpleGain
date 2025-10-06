@@ -1,0 +1,16 @@
+# File di Projucer e build
+*.jucer.local
+/Builds/*
+
+# Mac/Xcode
+build/
+*.xcodeproj
+*.xcworkspace
+.DS_Store
+
+# Windows/Visual Studio
+.vs/
+*.vcxproj
+*.sln
+Debug/
+Release/
